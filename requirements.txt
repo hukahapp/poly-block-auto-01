@@ -1,0 +1,24 @@
+# requirements.txt for polymarket-fast-loop (Simmer FastLoop Trader)
+
+# ───────────────────────────────────────────────────────────────
+# Core / HTTP
+requests>=2.28.0            # much cleaner & more reliable than urllib
+urllib3>=1.26.12,<3         # usually comes with requests, but good to pin
+
+# ───────────────────────────────────────────────────────────────
+# Optional but very useful / commonly added
+python-dotenv>=0.21.0       # for loading .env files (SIMMER_API_KEY etc.)
+loguru>=0.6.0               # nice drop-in replacement for print/logging
+
+# ───────────────────────────────────────────────────────────────
+# If you plan to use the tradejournal integration
+# (uncomment if you have /skills/tradejournal.py or similar)
+# tradejournal @ git+https://github.com/your-org/tradejournal.git#egg=tradejournal
+
+# ───────────────────────────────────────────────────────────────
+# Development / linting / type checking (not needed in production)
+# mypy>=1.5.0
+# ruff>=0.1.5
+# black>=23.0
+
+# Minimum versions that should work in 2025–2026
